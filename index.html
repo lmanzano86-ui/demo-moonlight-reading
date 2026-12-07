@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#141C34">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23141C34%27/%3E%3Cpath d=%27M21 5 A11.5 11.5 0 1 0 21 27 A9 9 0 1 1 21 5 Z%27 fill=%27%23EDE3CB%27/%3E%3C/svg%3E">
-<title>Moonlight Reading — Consultas, limpiezas, baños y remedios espirituales</title>
-<meta name="description" content="Moonlight Reading: consultas, limpiezas, baños y remedios espirituales. Saca tu cita en el calendario en línea. Lunes a viernes, 10:30 AM a 3:30 PM. Pago con Square.">
+<title>Moonlight Reading — Consultations, cleansings, baths and spiritual remedies</title>
+<meta name="description" content="Moonlight Reading: consultations, cleansings, baths and spiritual remedies. Book your appointment in the online calendar. Monday to Friday, 10:30 AM to 3:30 PM. Payment with Square.">
 <style>
   :root{
     --fondo:#141C34; --bloque:#241B33; --bloque2:#2C2142; --texto:#F3EEE6; --suave:#CFC4E2; --tenue:#AFA0CC;
@@ -20,6 +20,9 @@
   .botones{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
   .btn{display:inline-block;padding:14px 22px;border-radius:10px;font-size:16px;font-weight:bold;text-decoration:none}
   .btn-cita{background:var(--acento);color:var(--tinta-boton)}
+  .lang-switch{position:absolute;top:16px;right:16px;z-index:6;display:flex;gap:4px;background:rgba(20,28,52,.78);border:1px solid rgba(183,166,217,.4);border-radius:999px;padding:3px}
+  .lang-switch button{width:52px;text-align:center;border:0;background:transparent;color:var(--suave);font:inherit;font-size:13px;font-weight:bold;padding:6px 13px;border-radius:999px;cursor:pointer}
+  .lang-switch button.activo{background:var(--acento);color:var(--tinta-boton)}
 
   /* ---------- Portada asimetrica: el titulo se monta sobre la escena ---------- */
   .hero{position:relative;overflow:hidden;padding:96px 0 84px;background:linear-gradient(90deg, rgba(20,28,52,.92) 0%, rgba(20,28,52,.78) 42%, rgba(20,28,52,.25) 72%, rgba(20,28,52,.10) 100%), linear-gradient(0deg, rgba(20,28,52,.45) 0%, rgba(20,28,52,0) 26%), url('foto-portada.jpg') center 16%/cover no-repeat, var(--fondo)}
@@ -114,15 +117,16 @@
 
   <!-- PORTADA ASIMETRICA — el titulo se monta sobre la escena -->
   <header class="hero" role="img" aria-label="Fotografía de una mesa de consulta espiritual: vela encendida en candelabro antiguo de oro, bola de cristal y cartas del tarot entre humo de incienso">
+<div class="lang-switch" role="group" aria-label="Language / Idioma"><button type="button" data-lang-btn="en" class="activo">EN</button><button type="button" data-lang-btn="es">ES</button></div>
 <div class="contenedor hero-flex">
       <div class="hero-texto">
-        <div class="marca">Consultas · Limpiezas · Baños · Remedios</div>
+        <div class="marca" data-es="Consultas · Limpiezas · Baños · Remedios" data-en="Consultations · Cleansings · Baths · Remedies">Consultations · Cleansings · Baths · Remedies</div>
         <h1>Moonlight Reading</h1>
-        <p class="lema">¿Necesitas una consulta? A la luz de la vela, en privado y con calma: sal con claridad y con tu remedio indicado.</p>
+        <p class="lema" data-es="¿Necesitas una consulta? A la luz de la vela, en privado y con calma: sal con claridad y con tu remedio indicado." data-en="Do you need a consultation? By candlelight, in private and unhurried: leave with clarity and the remedy you need.">Do you need a consultation? By candlelight, in private and unhurried: leave with clarity and the remedy you need.</p>
         <div class="botones">
-          <a class="btn btn-cita" href="#">Sacar mi cita</a>
+          <a class="btn btn-cita" href="https://citaspro.newageprosystem.com/citas-moonlight-reading.html" data-es="Sacar mi cita" data-en="Book my appointment">Book my appointment</a>
         </div>
-        <p class="hero-datos">Lunes a viernes · 10:30 AM – 3:30 PM<br>Citas solo por el calendario en línea · Pago con Square</p>
+        <p class="hero-datos"><span data-es="Lunes a viernes · 10:30 AM – 3:30 PM" data-en="Monday to Friday · 10:30 AM – 3:30 PM">Monday to Friday · 10:30 AM – 3:30 PM</span><br><span data-es="Citas solo por el calendario en línea · Pago con Square" data-en="Appointments only through the online calendar · Payment with Square">Appointments only through the online calendar · Payment with Square</span></p>
       </div>
     </div>
     <div style="text-align:center;margin-top:26px" aria-hidden="true"><svg width="230" height="30" viewBox="0 0 230 30" fill="none" stroke="#C9B8E8" stroke-width="1.6"><path d="M4 15 L226 15" opacity=".35"/><circle cx="35" cy="15" r="6"/><path d="M75 5 A11 11 0 1 0 75 25 A8.5 8.5 0 1 1 75 5" fill="#C9B8E8" stroke="none"/><circle cx="115" cy="15" r="10"/><path d="M155 5 A11 11 0 1 1 155 25 A8.5 8.5 0 1 0 155 5" fill="#C9B8E8" stroke="none"/><circle cx="195" cy="15" r="6"/></svg></div>
@@ -134,14 +138,14 @@
     <div class="simbolo" style="bottom:0;left:1%" aria-hidden="true"><svg width="70" height="86" viewBox="0 0 70 86" fill="none" stroke="#C9B8E8" stroke-width="2.5"><circle cx="35" cy="28" r="20"/><path d="M20 68 L50 68 M26 68 L26 78 M44 68 L44 78 M14 82 L56 82"/></svg></div>
     <div class="contenedor">
       <div class="tirada-cab">
-        <h2>Lo que hacemos por ti</h2>
-        <p class="sub">Primero va la consulta: ahí se ve tu caso y se te indica lo que necesitas. Sin compromiso de más nada.</p>
+        <h2 data-es="Lo que hacemos por ti" data-en="What we do for you">What we do for you</h2>
+        <p class="sub" data-es="Primero va la consulta: ahí se ve tu caso y se te indica lo que necesitas. Sin compromiso de más nada." data-en="It starts with the consultation: your case is read and you are told what you need. No further obligation.">It starts with the consultation: your case is read and you are told what you need. No further obligation.</p>
       </div>
       <div class="tirada">
-        <div class="carta c1"><div class="carta-foto"><img src="servicio-consultas.jpg" alt="Fotografía de consultas a la luz de la vela"></div><div class="romano">I</div><h3>Consultas</h3><p>Tu lectura, en privado, para entender lo que te está pasando y qué camino tomar.</p></div>
-        <div class="carta c2"><div class="carta-foto"><img src="servicio-limpiezas.jpg" alt="Fotografía de limpiezas a la luz de la vela"></div><div class="romano">II</div><h3>Limpiezas</h3><p>Para quitarte lo cargado y lo que te está frenando, según lo que salga en tu consulta.</p></div>
-        <div class="carta c3"><div class="carta-foto"><img src="servicio-banos.jpg" alt="Fotografía de baños a la luz de la vela"></div><div class="romano">III</div><h3>Baños</h3><p>Baños espirituales preparados para tu caso, con sus indicaciones paso a paso.</p></div>
-        <div class="carta c4"><div class="carta-foto"><img src="servicio-remedios.jpg" alt="Fotografía de remedios espirituales a la luz de la vela"></div><div class="romano">IV</div><h3>Remedios espirituales</h3><p>El remedio que tu consulta indique, preparado para ti y explicado con calma.</p></div>
+        <div class="carta c1"><div class="carta-foto"><img src="servicio-consultas.jpg" alt="Fotografía de consultas a la luz de la vela"></div><div class="romano">I</div><h3 data-es="Consultas" data-en="Consultations">Consultations</h3><p data-es="Tu lectura, en privado, para entender lo que te está pasando y qué camino tomar." data-en="Your reading, in private, to understand what is happening to you and which path to take.">Your reading, in private, to understand what is happening to you and which path to take.</p></div>
+        <div class="carta c2"><div class="carta-foto"><img src="servicio-limpiezas.jpg" alt="Fotografía de limpiezas a la luz de la vela"></div><div class="romano">II</div><h3 data-es="Limpiezas" data-en="Cleansings">Cleansings</h3><p data-es="Para quitarte lo cargado y lo que te está frenando, según lo que salga en tu consulta." data-en="To remove what weighs on you and what is holding you back, as your consultation indicates.">To remove what weighs on you and what is holding you back, as your consultation indicates.</p></div>
+        <div class="carta c3"><div class="carta-foto"><img src="servicio-banos.jpg" alt="Fotografía de baños a la luz de la vela"></div><div class="romano">III</div><h3 data-es="Baños" data-en="Baths">Baths</h3><p data-es="Baños espirituales preparados para tu caso, con sus indicaciones paso a paso." data-en="Spiritual baths prepared for your case, with step-by-step instructions.">Spiritual baths prepared for your case, with step-by-step instructions.</p></div>
+        <div class="carta c4"><div class="carta-foto"><img src="servicio-remedios.jpg" alt="Fotografía de remedios espirituales a la luz de la vela"></div><div class="romano">IV</div><h3 data-es="Remedios espirituales" data-en="Spiritual remedies">Spiritual remedies</h3><p data-es="El remedio que tu consulta indique, preparado para ti y explicado con calma." data-en="The remedy your consultation indicates, prepared for you and explained calmly.">The remedy your consultation indicates, prepared for you and explained calmly.</p></div>
       </div>
     </div>
   </section>
@@ -150,30 +154,30 @@
   <section class="camino-sec">
     <div class="contenedor">
       <div class="camino-cab">
-        <h2>Así de simple</h2>
-        <p class="sub">Tres pasos, como las fases de la luna.</p>
+        <h2 data-es="Así de simple" data-en="As simple as that">As simple as that</h2>
+        <p class="sub" data-es="Tres pasos, como las fases de la luna." data-en="Three steps, like the phases of the moon.">Three steps, like the phases of the moon.</p>
       </div>
       <div class="camino">
         <svg class="camino-hilo" width="60" height="100%" viewBox="0 0 60 420" preserveAspectRatio="none" aria-hidden="true"><path d="M30 0 C 55 90, 5 150, 30 230 C 55 310, 10 360, 30 420" fill="none" stroke="#AFA0CC" stroke-width="1.6" stroke-dasharray="2 7" stroke-linecap="round"/></svg>
         <div class="estacion e1">
           <div class="fase f1"></div>
-          <div><div class="paso-num">Paso 1 · Luna creciente</div><h3>Saca tu cita</h3><p>En el calendario en línea eliges el día y la hora que te convengan.</p></div>
+          <div><div class="paso-num" data-es="Paso 1 · Luna creciente" data-en="Step 1 · Waxing moon">Step 1 · Waxing moon</div><h3 data-es="Saca tu cita" data-en="Book your appointment">Book your appointment</h3><p data-es="En el calendario en línea eliges el día y la hora que te convengan." data-en="In the online calendar you choose the day and time that suit you.">In the online calendar you choose the day and time that suit you.</p></div>
         </div>
         <div class="estacion e2">
           <div class="fase f2"></div>
-          <div><div class="paso-num">Paso 2 · Media luna</div><h3>Tu consulta</h3><p>De lunes a viernes, entre 10:30 AM y 3:30 PM, en privado y sin prisa.</p></div>
+          <div><div class="paso-num" data-es="Paso 2 · Media luna" data-en="Step 2 · Half moon">Step 2 · Half moon</div><h3 data-es="Tu consulta" data-en="Your consultation">Your consultation</h3><p data-es="De lunes a viernes, entre 10:30 AM y 3:30 PM, en privado y sin prisa." data-en="Monday to Friday, between 10:30 AM and 3:30 PM, in private and unhurried.">Monday to Friday, between 10:30 AM and 3:30 PM, in private and unhurried.</p></div>
         </div>
         <div class="estacion e3">
           <div class="fase f3"></div>
-          <div><div class="paso-num">Paso 3 · Luna llena</div><h3>Tu remedio</h3><p>Si tu caso lo lleva, sales con tu limpieza, tu baño o tu remedio indicado.</p></div>
+          <div><div class="paso-num" data-es="Paso 3 · Luna llena" data-en="Step 3 · Full moon">Step 3 · Full moon</div><h3 data-es="Tu remedio" data-en="Your remedy">Your remedy</h3><p data-es="Si tu caso lo lleva, sales con tu limpieza, tu baño o tu remedio indicado." data-en="If your case calls for it, you leave with your cleansing, your bath or your indicated remedy.">If your case calls for it, you leave with your cleansing, your bath or your indicated remedy.</p></div>
         </div>
       </div>
 
       <div class="medallon">
-        <h2>¿Lista o listo para tu consulta?</h2>
-        <p>Lunes a viernes · 10:30 AM – 3:30 PM · Pago con Square</p>
+        <h2 data-es="¿Lista o listo para tu consulta?" data-en="Ready for your consultation?">Ready for your consultation?</h2>
+        <p data-es="Lunes a viernes · 10:30 AM – 3:30 PM · Pago con Square" data-en="Monday to Friday · 10:30 AM – 3:30 PM · Payment with Square">Monday to Friday · 10:30 AM – 3:30 PM · Payment with Square</p>
         <div class="botones">
-          <a class="btn btn-cita" href="#">Sacar mi cita</a>
+          <a class="btn btn-cita" href="https://citaspro.newageprosystem.com/citas-moonlight-reading.html" data-es="Sacar mi cita" data-en="Book my appointment">Book my appointment</a>
         </div>
       </div>
     </div>
@@ -181,10 +185,15 @@
 
   <footer>
     <div class="contenedor">
-      Moonlight Reading — Consultas, limpiezas, baños y remedios espirituales<br>
-      <a href="#">Privacidad</a> · <a href="#">Términos</a> · <a href="#">Cookies</a>
+      <span data-es="Moonlight Reading — Consultas, limpiezas, baños y remedios espirituales" data-en="Moonlight Reading — Consultations, cleansings, baths and spiritual remedies">Moonlight Reading — Consultations, cleansings, baths and spiritual remedies</span><br>
+      <a href="#" data-es="Privacidad" data-en="Privacy">Privacy</a> · <a href="#" data-es="Términos" data-en="Terms">Terms</a> · <a href="#" data-es="Cookies" data-en="Cookies">Cookies</a>
     </div>
   </footer>
 
+<script>
+function mlSetLang(l){document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=(l==='en'?e.getAttribute('data-en'):e.getAttribute('data-es'));});document.documentElement.lang=l;document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.classList.toggle('activo',b.getAttribute('data-lang-btn')===l);});try{localStorage.setItem('ml-lang',l);}catch(e){}}
+document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.addEventListener('click',function(){mlSetLang(b.getAttribute('data-lang-btn'));});});
+mlSetLang((function(){try{return localStorage.getItem('ml-lang')||'en';}catch(e){return 'en';}})());
+</script>
 </body>
 </html>
